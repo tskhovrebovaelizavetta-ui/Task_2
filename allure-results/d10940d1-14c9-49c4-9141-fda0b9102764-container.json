@@ -1,0 +1,1 @@
+{"uuid": "21f172dc-c447-4861-a699-15040ac46d0a", "children": ["76f62b3e-ccb9-47bd-a026-d23ddcd5f5fd"], "befores": [{"name": "valid_ingredients", "status": "passed", "steps": [{"name": "Получить список ингредиентов", "status": "passed", "start": 1779268425430, "stop": 1779268425688}], "start": 1779268425430, "stop": 1779268425688}], "start": 1779268425430, "stop": 1779268425946}

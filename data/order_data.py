@@ -1,0 +1,2 @@
+INVALID_INGREDIENTS = ['invalid_hash_12345']
+EMPTY_INGREDIENTS = []
